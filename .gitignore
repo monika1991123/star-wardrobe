@@ -4,5 +4,6 @@ pass
 *.keystore
 out/
 *.apk
+!download/Star-*.apk
 *.idsig
 *.zip
